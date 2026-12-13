@@ -1,10 +1,38 @@
 {
-  "generated_at": "2026-12-13T17:51:50+09:00",
-  "period_start": "2026-12-06",
-  "period_end": "2026-12-13",
+  "generated_at": "2026-12-14T08:22:53+09:00",
+  "period_start": "2026-12-07",
+  "period_end": "2026-12-14",
   "articles": [
     {
       "id": 1,
+      "group": "final",
+      "score": 85,
+      "category": "プロダクト戦略",
+      "title": "作る前に止まるためのチェックリスト ― 需要を検証せず作り込んだSaaSの失敗から",
+      "source": "Zenn トピック:プロダクトマネジメント",
+      "date": "2026-12-13",
+      "lang": "JP",
+      "url": "https://zenn.dev/shogithub/articles/b3547dcf3bd4c1",
+      "triage_reason": "失敗事例の分析とチェックリストがPM戦略に深く関連",
+      "translate_status": "not_needed",
+      "summary": ""
+    },
+    {
+      "id": 2,
+      "group": "final",
+      "score": 85,
+      "category": "AI PM",
+      "title": "エッジAIの実機検証を自動化：HILテスト×LLMによるテストシナリオ生成",
+      "source": "Zenn トピック:productmanagement",
+      "date": "2026-12-13",
+      "lang": "JP",
+      "url": "https://zenn.dev/esperanza/articles/auto-20261211-181142",
+      "triage_reason": "エッジAI開発における検証コストの課題と自動化手法を実務的に解説",
+      "translate_status": "not_needed",
+      "summary": ""
+    },
+    {
+      "id": 3,
       "group": "final",
       "score": 85,
       "category": "プロダクト戦略",
@@ -18,7 +46,7 @@
       "summary": ""
     },
     {
-      "id": 2,
+      "id": 4,
       "group": "final",
       "score": 85,
       "category": "プロダクト戦略",
@@ -32,7 +60,7 @@
       "summary": ""
     },
     {
-      "id": 3,
+      "id": 5,
       "group": "final",
       "score": 85,
       "category": "プロダクト戦略",
@@ -46,21 +74,7 @@
       "summary": ""
     },
     {
-      "id": 4,
-      "group": "final",
-      "score": 85,
-      "category": "プロダクト戦略",
-      "title": "AIのおかげで、本当の意味で仮説検証が「アジャイル」になってきた",
-      "source": "note ハッシュタグ:プロダクトマネジメント",
-      "date": "2026-12-11",
-      "lang": "JP",
-      "url": "https://note.com/novel_squid5981/n/n1c8e99119181",
-      "triage_reason": "AIが仮説検証に与える影響を実務的に分析",
-      "translate_status": "not_needed",
-      "summary": ""
-    },
-    {
-      "id": 5,
+      "id": 6,
       "group": "final",
       "score": 85,
       "category": "プロダクト戦略",
@@ -74,7 +88,7 @@
       "summary": ""
     },
     {
-      "id": 6,
+      "id": 7,
       "group": "final",
       "score": 85,
       "category": "AI PM",
@@ -88,21 +102,21 @@
       "summary": ""
     },
     {
-      "id": 7,
+      "id": 8,
       "group": "final",
-      "score": 85,
-      "category": "プロダクト戦略",
-      "title": "Juiceroはなぜ死んだのか ― 1億2,000万ドルを集めた699ドルのジューサーが「手で絞れる」と暴かれた日",
-      "source": "Zenn トピック:プロダクトマネジメント",
-      "date": "2026-12-06",
+      "score": 80,
+      "category": "AI PM",
+      "title": "作るのは速くなったのに、なぜ楽にならないのか ― AIの時代に「作る前に決める仕事」を3段階で整える",
+      "source": "note ハッシュタグ:プロダクトマネジメント",
+      "date": "2026-12-13",
       "lang": "JP",
-      "url": "https://zenn.dev/shogithub/articles/74c38fc8e56466",
-      "triage_reason": "失敗事例の分析でプロダクト戦略の教訓を提供",
+      "url": "https://note.com/yodayu/n/n5480c5ce5de2",
+      "triage_reason": "AI導入後の作業効率と戦略的判断のバランスを論じる実務的アドバイス",
       "translate_status": "not_needed",
       "summary": ""
     },
     {
-      "id": 8,
+      "id": 9,
       "group": "final",
       "score": 75,
       "category": "プロダクト戦略",
@@ -116,7 +130,7 @@
       "summary": ""
     },
     {
-      "id": 9,
+      "id": 10,
       "group": "final",
       "score": 75,
       "category": "プロダクト戦略",
@@ -130,7 +144,7 @@
       "summary": ""
     },
     {
-      "id": 10,
+      "id": 11,
       "group": "others",
       "score": 85,
       "category": "AI PM",
@@ -146,7 +160,7 @@
       "summary_ja": "200ドルのプランを利用した場合、Claude Codeを30日間使用するにあたる費用は5,929ドルと見積もりました。以下に、AI関連の請求額を基準値として把握する方法、および品質を損なうことなくその費用を削減できる6つの手段をご紹介します。"
     },
     {
-      "id": 11,
+      "id": 12,
       "group": "others",
       "score": 85,
       "category": "AI PM",
@@ -162,7 +176,7 @@
       "summary_ja": "マイクロソフトのスミット・チャウハン氏が開発したExcelのエージェントは、人間が71%の正解率を記録した場合に57%の正解率しか達成できませんでした。リリース前には評価プロセスが行われ、その後毎週3つの数値がチェックされています。"
     },
     {
-      "id": 12,
+      "id": 13,
       "group": "others",
       "score": 85,
       "category": "AI PM",
@@ -178,7 +192,7 @@
       "summary_ja": "今すぐ視聴（39分）｜🎙️ ニック・メイヒュ（Metaview）が、クロード・コード（Claude Code）の設定方法、MCPコネクタ（MCP Connector）、およびSlackエージェント（Slack Agent）について解説します。これらの取り組みにより、彼の会社ではAIの導入率が1年未満で20％未満から90％にまで急増しました。"
     },
     {
-      "id": 13,
+      "id": 14,
       "group": "others",
       "score": 85,
       "category": "AI PM",
@@ -194,7 +208,7 @@
       "summary_ja": "チームがChatGPT、Claude、Gemini、Muse向けに製品をどのように設計しているか。Figma、Notion、HubSpot、Coinbaseなどから40件以上の実際の事例を紹介。"
     },
     {
-      "id": 14,
+      "id": 15,
       "group": "others",
       "score": 85,
       "category": "AI PM",
@@ -210,35 +224,35 @@
       "summary_ja": "Atlassianのプロダクトマネージャーであるアヴィノアム・ゼレンコは、3つの自動化ルールと2人のエージェントを活用して、顧客からのあらゆるフィードバックを電話連絡、要約、および週次テーマレポートに変換しています。"
     },
     {
-      "id": 15,
-      "group": "others",
-      "score": 70,
-      "category": "B2B SaaS",
-      "title": "作る人から、変える人へーーAI時代にエンジニアの仕事が事業全体に広がるまで",
-      "source": "Sansan Builders Box",
-      "date": "2026-12-12",
-      "lang": "JP",
-      "url": "https://buildersbox.corp-sansan.com/entry/2026/12/12/110000",
-      "triage_reason": "AI活用の実務事例だが分析が浅い",
-      "translate_status": "not_needed",
-      "summary": ""
-    },
-    {
       "id": 16,
       "group": "others",
       "score": 70,
-      "category": "プロダクト戦略",
-      "title": "デザインレビューとは？観点を先に決めて、振り出しに戻らない進め方",
-      "source": "note ハッシュタグ:プロダクトマネジメント",
-      "date": "2026-12-12",
+      "category": "キャリア・組織",
+      "title": "非エンジニアPdMの生存戦略：Claude Codeを相棒に、仕様把握・モック作成・ゴール策定に挑んでみた話",
+      "source": "Qiita タグ:プロダクトマネジメント",
+      "date": "2026-12-13",
       "lang": "JP",
-      "url": "https://note.com/muture/n/nf3d01003d40c",
-      "triage_reason": "デザインレビューの実務手順と観点選定のアドバイスを含むが、深い分析が不足",
+      "url": "https://qiita.com/nishiyama_sapeet/items/947721364c95d4951290",
+      "triage_reason": "非エンジニアPMの実務体験とAI活用の具体例が紹介されている",
       "translate_status": "not_needed",
       "summary": ""
     },
     {
       "id": 17,
+      "group": "others",
+      "score": 70,
+      "category": "プロダクト戦略",
+      "title": "機能を10個説明しても、伝わらない｜物語で学ぶプロダクトづくり 第12回「ひとことで言い表す」",
+      "source": "note ハッシュタグ:プロダクトマネジメント",
+      "date": "2026-12-13",
+      "lang": "JP",
+      "url": "https://note.com/matsuno_hiroshi/n/n90d8fe49a8f4",
+      "triage_reason": "プロダクト伝達の戦略的視点を提示",
+      "translate_status": "not_needed",
+      "summary": ""
+    },
+    {
+      "id": 18,
       "group": "others",
       "score": 70,
       "category": "キャリア・組織",
@@ -252,7 +266,35 @@
       "summary": ""
     },
     {
-      "id": 18,
+      "id": 19,
+      "group": "others",
+      "score": 70,
+      "category": "プロダクト戦略",
+      "title": "デザインレビューとは？観点を先に決めて、振り出しに戻らない進め方",
+      "source": "note ハッシュタグ:プロダクトマネジメント",
+      "date": "2026-12-12",
+      "lang": "JP",
+      "url": "https://note.com/muture/n/nf3d01003d40c",
+      "triage_reason": "デザインレビューの実務手順と観点選定のアドバイスを含むが、深い分析が不足",
+      "translate_status": "not_needed",
+      "summary": ""
+    },
+    {
+      "id": 20,
+      "group": "others",
+      "score": 70,
+      "category": "B2B SaaS",
+      "title": "作る人から、変える人へーーAI時代にエンジニアの仕事が事業全体に広がるまで",
+      "source": "Sansan Builders Box",
+      "date": "2026-12-12",
+      "lang": "JP",
+      "url": "https://buildersbox.corp-sansan.com/entry/2026/12/12/110000",
+      "triage_reason": "AI活用の実務事例だが分析が浅い",
+      "translate_status": "not_needed",
+      "summary": ""
+    },
+    {
+      "id": 21,
       "group": "others",
       "score": 70,
       "category": "AI PM",
@@ -268,7 +310,7 @@
       "summary_ja": "今すぐ視聴（34分）| 🎙️ GPT-6.3 Astraの実際の使用レビュー：Codex Persistent Modeの活用、70個のサブエージェントが一晩で約25万行のコードを削除する様子、コードのみを使って制作されたBlenderアニメーション、そしてOpen…"
     },
     {
-      "id": 19,
+      "id": 22,
       "group": "others",
       "score": 70,
       "category": "キャリア・組織",
@@ -282,48 +324,6 @@
       "summary": "",
       "title_ja": "プロダクトエグゼクティブとして起業家になるための真実の道筋",
       "summary_ja": "あるCPO（チーフプロダクトオフィサー）の収益・コスト、そしてなぜ大手テクノロジー企業が彼を欲しがったのか"
-    },
-    {
-      "id": 20,
-      "group": "others",
-      "score": 70,
-      "category": "プロダクト戦略",
-      "title": "AIに仕事を任せるとき、私が自分に残した仕事",
-      "source": "note ハッシュタグ:プロダクトマネジメント",
-      "date": "2026-12-11",
-      "lang": "JP",
-      "url": "https://note.com/egaku0512/n/ne1e4807ae1d2",
-      "triage_reason": "AI活用の実務体験を共有し、プロダクト戦略への考察が含まれている",
-      "translate_status": "not_needed",
-      "summary": ""
-    },
-    {
-      "id": 21,
-      "group": "others",
-      "score": 70,
-      "category": "プロダクト戦略",
-      "title": "オポチュニティバックログとは？作る前に「困りごと」を並べる",
-      "source": "note ハッシュタグ:プロダクトマネジメント",
-      "date": "2026-12-11",
-      "lang": "JP",
-      "url": "https://note.com/muture/n/n3ea92a9b6330",
-      "triage_reason": "困りごとの整理方法を実務的に解説しているが、分析が浅い",
-      "translate_status": "not_needed",
-      "summary": ""
-    },
-    {
-      "id": 22,
-      "group": "others",
-      "score": 70,
-      "category": "プロダクト戦略",
-      "title": "ジャベリンボードとは？顧客→課題→解決策の順に、前提を1つずつ試す",
-      "source": "note ハッシュタグ:プロダクトマネジメント",
-      "date": "2026-12-11",
-      "lang": "JP",
-      "url": "https://note.com/muture/n/n16085214876b",
-      "triage_reason": "仮説検証手法の紹介だが実務への応用例が明確",
-      "translate_status": "not_needed",
-      "summary": ""
     },
     {
       "id": 23,
