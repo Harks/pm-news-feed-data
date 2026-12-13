@@ -1,10 +1,38 @@
 {
-  "generated_at": "2026-12-13T10:41:51+09:00",
+  "generated_at": "2026-12-13T17:51:50+09:00",
   "period_start": "2026-12-06",
   "period_end": "2026-12-13",
   "articles": [
     {
       "id": 1,
+      "group": "final",
+      "score": 85,
+      "category": "プロダクト戦略",
+      "title": "AppleがAIエージェントStoreを検討？年間400億ドル防衛の裏側",
+      "source": "note ハッシュタグ:プロダクトマネジメント",
+      "date": "2026-12-12",
+      "lang": "JP",
+      "url": "https://note.com/spikek/n/n4624ddaf9f16",
+      "triage_reason": "AppleのAI戦略と収益モデルの実務的洞察",
+      "translate_status": "not_needed",
+      "summary": ""
+    },
+    {
+      "id": 2,
+      "group": "final",
+      "score": 85,
+      "category": "プロダクト戦略",
+      "title": "PMは感覚で決めるのをやめよう。定量的な優先順位付け【RICEフレームワーク】徹底解説",
+      "source": "note ハッシュタグ:プロダクトマネジメント",
+      "date": "2026-12-12",
+      "lang": "JP",
+      "url": "https://note.com/asahi_3/n/n18cbe192a46d",
+      "triage_reason": "RICEフレームワークの実務的解説で戦略決定に影響",
+      "translate_status": "not_needed",
+      "summary": ""
+    },
+    {
+      "id": 3,
       "group": "final",
       "score": 85,
       "category": "プロダクト戦略",
@@ -18,7 +46,7 @@
       "summary": ""
     },
     {
-      "id": 2,
+      "id": 4,
       "group": "final",
       "score": 85,
       "category": "プロダクト戦略",
@@ -32,21 +60,7 @@
       "summary": ""
     },
     {
-      "id": 3,
-      "group": "final",
-      "score": 85,
-      "category": "プロダクト戦略",
-      "title": "AI時代、PdMは何をする人になるのか",
-      "source": "note ハッシュタグ:プロダクトマネジメント",
-      "date": "2026-12-11",
-      "lang": "JP",
-      "url": "https://note.com/pij/n/nf5cb70b783f2",
-      "triage_reason": "AI時代におけるPdMの戦略的役割を深く分析",
-      "translate_status": "not_needed",
-      "summary": ""
-    },
-    {
-      "id": 4,
+      "id": 5,
       "group": "final",
       "score": 85,
       "category": "プロダクト戦略",
@@ -60,7 +74,7 @@
       "summary": ""
     },
     {
-      "id": 5,
+      "id": 6,
       "group": "final",
       "score": 85,
       "category": "AI PM",
@@ -74,7 +88,7 @@
       "summary": ""
     },
     {
-      "id": 6,
+      "id": 7,
       "group": "final",
       "score": 85,
       "category": "プロダクト戦略",
@@ -88,7 +102,7 @@
       "summary": ""
     },
     {
-      "id": 7,
+      "id": 8,
       "group": "final",
       "score": 75,
       "category": "プロダクト戦略",
@@ -98,20 +112,6 @@
       "lang": "JP",
       "url": "https://note.com/zerodraft/n/nbb1a66c8128f",
       "triage_reason": "マスプロダクトと受注開発の企画プロセスの違いを実務経験を基に分析",
-      "translate_status": "not_needed",
-      "summary": ""
-    },
-    {
-      "id": 8,
-      "group": "final",
-      "score": 75,
-      "category": "プロダクト戦略",
-      "title": "仮説の優先順位のつけ方：影響度×確信度で最初の1つを選ぶ",
-      "source": "note ハッシュタグ:プロダクトマネジメント",
-      "date": "2026-12-11",
-      "lang": "JP",
-      "url": "https://note.com/muture/n/n37f75d330fdf",
-      "triage_reason": "仮説優先順位の実務的フレームワークを紹介",
       "translate_status": "not_needed",
       "summary": ""
     },
@@ -134,6 +134,38 @@
       "group": "others",
       "score": 85,
       "category": "AI PM",
+      "title": "The Ultimate Guide to Cutting Your AI Bill",
+      "source": "Product Growth (Aakash Gupta)",
+      "date": "2026-12-12",
+      "lang": "EN",
+      "url": "https://www.news.aakashg.com/p/how-to-cut-your-ai-bill",
+      "triage_reason": "AIコスト削減の実務的アドバイスと分析が含まれる",
+      "translate_status": "done",
+      "summary": "",
+      "title_ja": "AI関連の費用を削減するための究極のガイド",
+      "summary_ja": "200ドルのプランを利用した場合、Claude Codeを30日間使用するにあたる費用は5,929ドルと見積もりました。以下に、AI関連の請求額を基準値として把握する方法、および品質を損なうことなくその費用を削減できる6つの手段をご紹介します。"
+    },
+    {
+      "id": 11,
+      "group": "others",
+      "score": 85,
+      "category": "AI PM",
+      "title": "How to Measure Your AI Features, with Sumit Chauhan, EVP of Microsoft Office",
+      "source": "Product Growth (Aakash Gupta)",
+      "date": "2026-12-10",
+      "lang": "EN",
+      "url": "https://www.news.aakashg.com/p/excel-agent-ship-decision",
+      "triage_reason": "AI測定手法と実務事例を含む実践的分析",
+      "translate_status": "done",
+      "summary": "",
+      "title_ja": "Microsoft OfficeのEVPであるSumit Chauhan氏と共に、AI機能の評価方法について解説します。",
+      "summary_ja": "マイクロソフトのスミット・チャウハン氏が開発したExcelのエージェントは、人間が71%の正解率を記録した場合に57%の正解率しか達成できませんでした。リリース前には評価プロセスが行われ、その後毎週3つの数値がチェックされています。"
+    },
+    {
+      "id": 12,
+      "group": "others",
+      "score": 85,
+      "category": "AI PM",
       "title": "How Metaview hit 90% AI adoption company-wide | Nick Mayhew",
       "source": "Lenny's Newsletter",
       "date": "2026-12-09",
@@ -146,7 +178,7 @@
       "summary_ja": "今すぐ視聴（39分）｜🎙️ ニック・メイヒュ（Metaview）が、クロード・コード（Claude Code）の設定方法、MCPコネクタ（MCP Connector）、およびSlackエージェント（Slack Agent）について解説します。これらの取り組みにより、彼の会社ではAIの導入率が1年未満で20％未満から90％にまで急増しました。"
     },
     {
-      "id": 11,
+      "id": 13,
       "group": "others",
       "score": 85,
       "category": "AI PM",
@@ -162,21 +194,23 @@
       "summary_ja": "チームがChatGPT、Claude、Gemini、Muse向けに製品をどのように設計しているか。Figma、Notion、HubSpot、Coinbaseなどから40件以上の実際の事例を紹介。"
     },
     {
-      "id": 12,
+      "id": 14,
       "group": "others",
-      "score": 70,
-      "category": "キャリア・組織",
-      "title": "作れるから作るのは職務放棄 「工数足りませんで」で断れなくなった世界で僕たちはどう生きるか",
-      "source": "note ハッシュタグ:プロダクトマネジメント",
-      "date": "2026-12-12",
-      "lang": "JP",
-      "url": "https://note.com/gimupop/n/n226c49bd7374",
-      "triage_reason": "PMの業務変化と責任に関する実務的考察",
-      "translate_status": "not_needed",
-      "summary": ""
+      "score": 85,
+      "category": "AI PM",
+      "title": "I Agentified My Entire Customer Feedback Loop, with Atlassian Principal AI PM Avinoam Zelenko",
+      "source": "Product Growth (Aakash Gupta)",
+      "date": "2026-12-08",
+      "lang": "EN",
+      "url": "https://www.news.aakashg.com/p/automate-customer-feedback-loop",
+      "triage_reason": "AIを活用したフィードバックプロセスの実務事例",
+      "translate_status": "done",
+      "summary": "",
+      "title_ja": "私は、AtlassianのAIプロダクトマネージャーであるAvinoam Zelenkoの協力を得て、顧客フィードバックの全プロセスを自動化しました。",
+      "summary_ja": "Atlassianのプロダクトマネージャーであるアヴィノアム・ゼレンコは、3つの自動化ルールと2人のエージェントを活用して、顧客からのあらゆるフィードバックを電話連絡、要約、および週次テーマレポートに変換しています。"
     },
     {
-      "id": 13,
+      "id": 15,
       "group": "others",
       "score": 70,
       "category": "B2B SaaS",
@@ -190,7 +224,35 @@
       "summary": ""
     },
     {
-      "id": 14,
+      "id": 16,
+      "group": "others",
+      "score": 70,
+      "category": "プロダクト戦略",
+      "title": "デザインレビューとは？観点を先に決めて、振り出しに戻らない進め方",
+      "source": "note ハッシュタグ:プロダクトマネジメント",
+      "date": "2026-12-12",
+      "lang": "JP",
+      "url": "https://note.com/muture/n/nf3d01003d40c",
+      "triage_reason": "デザインレビューの実務手順と観点選定のアドバイスを含むが、深い分析が不足",
+      "translate_status": "not_needed",
+      "summary": ""
+    },
+    {
+      "id": 17,
+      "group": "others",
+      "score": 70,
+      "category": "キャリア・組織",
+      "title": "作れるから作るのは職務放棄 「工数足りませんで」で断れなくなった世界で僕たちはどう生きるか",
+      "source": "note ハッシュタグ:プロダクトマネジメント",
+      "date": "2026-12-12",
+      "lang": "JP",
+      "url": "https://note.com/gimupop/n/n226c49bd7374",
+      "triage_reason": "PMの業務変化と責任に関する実務的考察",
+      "translate_status": "not_needed",
+      "summary": ""
+    },
+    {
+      "id": 18,
       "group": "others",
       "score": 70,
       "category": "AI PM",
@@ -206,21 +268,37 @@
       "summary_ja": "今すぐ視聴（34分）| 🎙️ GPT-6.3 Astraの実際の使用レビュー：Codex Persistent Modeの活用、70個のサブエージェントが一晩で約25万行のコードを削除する様子、コードのみを使って制作されたBlenderアニメーション、そしてOpen…"
     },
     {
-      "id": 15,
+      "id": 19,
+      "group": "others",
+      "score": 70,
+      "category": "キャリア・組織",
+      "title": "The Honest Math on Becoming a Founder as a Product Executive",
+      "source": "The Skip",
+      "date": "2026-12-11",
+      "lang": "EN",
+      "url": "https://theskip.substack.com/p/the-honest-math-on-becoming-a-founder",
+      "triage_reason": "PMのキャリア選択と起業の実務的考察",
+      "translate_status": "done",
+      "summary": "",
+      "title_ja": "プロダクトエグゼクティブとして起業家になるための真実の道筋",
+      "summary_ja": "あるCPO（チーフプロダクトオフィサー）の収益・コスト、そしてなぜ大手テクノロジー企業が彼を欲しがったのか"
+    },
+    {
+      "id": 20,
       "group": "others",
       "score": 70,
       "category": "プロダクト戦略",
-      "title": "デザインレビューとは？観点を先に決めて、振り出しに戻らない進め方",
+      "title": "AIに仕事を任せるとき、私が自分に残した仕事",
       "source": "note ハッシュタグ:プロダクトマネジメント",
-      "date": "2026-12-12",
+      "date": "2026-12-11",
       "lang": "JP",
-      "url": "https://note.com/muture/n/nf3d01003d40c",
-      "triage_reason": "デザインレビューの実務手順と観点選定のアドバイスを含むが、深い分析が不足",
+      "url": "https://note.com/egaku0512/n/ne1e4807ae1d2",
+      "triage_reason": "AI活用の実務体験を共有し、プロダクト戦略への考察が含まれている",
       "translate_status": "not_needed",
       "summary": ""
     },
     {
-      "id": 16,
+      "id": 21,
       "group": "others",
       "score": 70,
       "category": "プロダクト戦略",
@@ -234,7 +312,7 @@
       "summary": ""
     },
     {
-      "id": 17,
+      "id": 22,
       "group": "others",
       "score": 70,
       "category": "プロダクト戦略",
@@ -248,7 +326,7 @@
       "summary": ""
     },
     {
-      "id": 18,
+      "id": 23,
       "group": "others",
       "score": 70,
       "category": "プロダクト戦略",
@@ -258,80 +336,6 @@
       "lang": "JP",
       "url": "https://buildersbox.corp-sansan.com/entry/2026/12/08/110000",
       "triage_reason": "MDMからDDMへの移行に関する実務的洞察",
-      "translate_status": "not_needed",
-      "summary": ""
-    },
-    {
-      "id": 19,
-      "group": "others",
-      "score": 70,
-      "category": "キャリア・組織",
-      "title": "The management training you never got",
-      "source": "Lenny's Newsletter",
-      "date": "2026-12-08",
-      "lang": "EN",
-      "url": "https://www.lennysnewsletter.com/p/the-management-training-you-never",
-      "triage_reason": "マネジメントスキルのフレームワークを提示し、キャリア形成に役立つ",
-      "translate_status": "done",
-      "summary": "",
-      "title_ja": "あなたが一度も受けることのなかったマネジメントトレーニング…",
-      "summary_ja": "「マネジメント・プリズム（Management Prism）」をご紹介します。これは、優れたマネージャーになるために必要なスキル、戦略、そしてビジョンを評価するための9つの質問から構成されています。"
-    },
-    {
-      "id": 20,
-      "group": "others",
-      "score": 70,
-      "category": "AI PM",
-      "title": "🔵 Google’s Neon is winning, but its Apps are Under Attack",
-      "source": "Department of Product",
-      "date": "2026-12-06",
-      "lang": "EN",
-      "url": "https://departmentofproduct.substack.com/p/googles-neon-is-winning-but-its-apps",
-      "triage_reason": "AI関連の実務的洞察と戦略的動向を含むが分析が浅い",
-      "translate_status": "done",
-      "summary": "",
-      "title_ja": "🔵 GoogleのNeonは成功を収めていますが、その提供するアプリは攻撃の対象となっています。",
-      "summary_ja": "さらに：なぜデザインが依然として重要なのか、OpenAIの収益が500億ドルで頭打ちしている理由、ジャック・ドーシーが「Block」がマネージャーの仕事をどのように変えているかについて語る"
-    },
-    {
-      "id": 21,
-      "group": "others",
-      "score": 65,
-      "category": "プロダクト戦略",
-      "title": "『作ったのに伝わってない』と気づいたPdMが、立ち話からユーザー100人の前で話すまで",
-      "source": "Qiita タグ:プロダクトマネジメント",
-      "date": "2026-12-12",
-      "lang": "JP",
-      "url": "https://qiita.com/yuki-ma/items/dc95e2f4c15a25e70cc2",
-      "triage_reason": "ユーザー理解と製品改善の実務的アプローチが描かれている",
-      "translate_status": "not_needed",
-      "summary": ""
-    },
-    {
-      "id": 22,
-      "group": "others",
-      "score": 65,
-      "category": "その他",
-      "title": "GPUの在庫切れに備える〜Karpenter＋ODCR＋SPで実現するEKSクラスターのノード戦略〜",
-      "source": "Sansan Builders Box",
-      "date": "2026-12-10",
-      "lang": "JP",
-      "url": "https://buildersbox.corp-sansan.com/entry/2026/12/10/110000",
-      "triage_reason": "技術的なノード戦略だがPM実務への直接的な価値が低い",
-      "translate_status": "not_needed",
-      "summary": ""
-    },
-    {
-      "id": 23,
-      "group": "others",
-      "score": 65,
-      "category": "キャリア・組織",
-      "title": "社内初の「プロダクトデザイナー兼PdM」を半年やってみて見えた光と影",
-      "source": "Qiita タグ:プロダクトマネジメント",
-      "date": "2026-12-09",
-      "lang": "JP",
-      "url": "https://qiita.com/uxellie/items/de6ef615d9cab9fa4491",
-      "triage_reason": "兼任ロールの実務体験を共有し、キャリア形成に参考になる",
       "translate_status": "not_needed",
       "summary": ""
     }
