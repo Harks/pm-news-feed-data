@@ -1,10 +1,66 @@
 {
-  "generated_at": "2026-12-15T08:24:38+09:00",
-  "period_start": "2026-12-08",
-  "period_end": "2026-12-15",
+  "generated_at": "2026-12-16T07:44:50+09:00",
+  "period_start": "2026-12-09",
+  "period_end": "2026-12-16",
   "articles": [
     {
       "id": 1,
+      "group": "final",
+      "score": 85,
+      "category": "プロダクト戦略",
+      "title": "チーム定例で使う15分のプロダクト判断演習｜数字が割れたとき、進める？止める？",
+      "source": "note ハッシュタグ:プロダクトマネジメント",
+      "date": "2026-12-15",
+      "lang": "JP",
+      "url": "https://note.com/umig_labo/n/n318aa76b8af5",
+      "triage_reason": "プロダクト判断プロセスの実践的な演習法を提示",
+      "translate_status": "not_needed",
+      "summary": ""
+    },
+    {
+      "id": 2,
+      "group": "final",
+      "score": 85,
+      "category": "AI PM",
+      "title": "AIがちゃんと仕事をしているか確かめる、最初のEvalの作り方6ステップ",
+      "source": "note ハッシュタグ:プロダクトマネジメント",
+      "date": "2026-12-15",
+      "lang": "JP",
+      "url": "https://note.com/synapse_vector/n/nebf0fc7e340e",
+      "triage_reason": "AI評価の実務的手法を具体的に解説",
+      "translate_status": "not_needed",
+      "summary": ""
+    },
+    {
+      "id": 3,
+      "group": "final",
+      "score": 85,
+      "category": "プロダクト戦略",
+      "title": "失敗理由の数字はどう読むか ― 70%と43%を混ぜると判断を間違える",
+      "source": "Zenn トピック:プロダクトマネジメント",
+      "date": "2026-12-15",
+      "lang": "JP",
+      "url": "https://zenn.dev/shogithub/articles/47566f7aee764b",
+      "triage_reason": "失敗事例の分析と統計的読み方を実務に応用できる深い洞察",
+      "translate_status": "not_needed",
+      "summary": ""
+    },
+    {
+      "id": 4,
+      "group": "final",
+      "score": 85,
+      "category": "プロダクト戦略",
+      "title": "間違える自動化は、手動よりも信頼を壊す ― Sansan→Salesforce連携で「あえて自動化しない」と決めた話",
+      "source": "Sansan Builders Box",
+      "date": "2026-12-14",
+      "lang": "JP",
+      "url": "https://buildersbox.corp-sansan.com/entry/2026/12/14/150000",
+      "triage_reason": "自動化と信頼のバランスに関する実務的考察",
+      "translate_status": "not_needed",
+      "summary": ""
+    },
+    {
+      "id": 5,
       "group": "final",
       "score": 85,
       "category": "プロダクト戦略",
@@ -18,7 +74,7 @@
       "summary": ""
     },
     {
-      "id": 2,
+      "id": 6,
       "group": "final",
       "score": 85,
       "category": "AI PM",
@@ -32,21 +88,7 @@
       "summary": ""
     },
     {
-      "id": 3,
-      "group": "final",
-      "score": 85,
-      "category": "プロダクト戦略",
-      "title": "AppleがAIエージェントStoreを検討？年間400億ドル防衛の裏側",
-      "source": "note ハッシュタグ:プロダクトマネジメント",
-      "date": "2026-12-12",
-      "lang": "JP",
-      "url": "https://note.com/spikek/n/n4624ddaf9f16",
-      "triage_reason": "AppleのAI戦略と収益モデルの実務的洞察",
-      "translate_status": "not_needed",
-      "summary": ""
-    },
-    {
-      "id": 4,
+      "id": 7,
       "group": "final",
       "score": 85,
       "category": "プロダクト戦略",
@@ -56,48 +98,6 @@
       "lang": "JP",
       "url": "https://zenn.dev/hrn_dev_work/articles/ai-release-check-meeting-guide",
       "triage_reason": "AI活用とリリースプロセスの実務的考察が含まれる",
-      "translate_status": "not_needed",
-      "summary": ""
-    },
-    {
-      "id": 5,
-      "group": "final",
-      "score": 85,
-      "category": "プロダクト戦略",
-      "title": "Zumeはなぜ死んだのか ― 約4億4,600万ドルを集めたロボットピザが、包装会社になっても生き残れなかった理由",
-      "source": "Zenn トピック:プロダクトマネジメント",
-      "date": "2026-12-08",
-      "lang": "JP",
-      "url": "https://zenn.dev/shogithub/articles/1e2ae2ca96355e",
-      "triage_reason": "失敗事例の分析で戦略的判断を学べる",
-      "translate_status": "not_needed",
-      "summary": ""
-    },
-    {
-      "id": 6,
-      "group": "final",
-      "score": 85,
-      "category": "AI PM",
-      "title": "実データから作ったペルソナをAIに演じさせて、A/Bテストをしてみた",
-      "source": "Zenn トピック:プロダクトマネジメント",
-      "date": "2026-12-08",
-      "lang": "JP",
-      "url": "https://zenn.dev/tokium_dev/articles/ab-test-ai-persona-100",
-      "triage_reason": "AIをA/Bテストに応用する実践的分析",
-      "translate_status": "not_needed",
-      "summary": ""
-    },
-    {
-      "id": 7,
-      "group": "final",
-      "score": 80,
-      "category": "AI PM",
-      "title": "作るのは速くなったのに、なぜ楽にならないのか ― AIの時代に「作る前に決める仕事」を3段階で整える",
-      "source": "note ハッシュタグ:プロダクトマネジメント",
-      "date": "2026-12-13",
-      "lang": "JP",
-      "url": "https://note.com/yodayu/n/n5480c5ce5de2",
-      "triage_reason": "AI導入後の作業効率と戦略的判断のバランスを論じる実務的アドバイス",
       "translate_status": "not_needed",
       "summary": ""
     },
@@ -117,20 +117,6 @@
     },
     {
       "id": 9,
-      "group": "final",
-      "score": 75,
-      "category": "プロダクト戦略",
-      "title": "Figmaをやめて、デモサイトを「動く仕様書」にした",
-      "source": "Zenn トピック:プロダクトマネジメント",
-      "date": "2026-12-08",
-      "lang": "JP",
-      "url": "https://zenn.dev/counterworks/articles/5507ba4406d7d8",
-      "triage_reason": "プロダクト開発におけるデモサイト活用の実務的洞察",
-      "translate_status": "not_needed",
-      "summary": ""
-    },
-    {
-      "id": 10,
       "group": "others",
       "score": 85,
       "category": "AI PM",
@@ -146,7 +132,7 @@
       "summary_ja": "200ドルのプランを利用した場合、Claude Codeを30日間使用するにあたる費用は5,929ドルと見積もりました。以下に、AI関連の請求額を基準値として把握する方法、および品質を損なうことなくその費用を削減できる6つの手段をご紹介します。"
     },
     {
-      "id": 11,
+      "id": 10,
       "group": "others",
       "score": 85,
       "category": "AI PM",
@@ -162,7 +148,7 @@
       "summary_ja": "マイクロソフトのスミット・チャウハン氏が開発したExcelのエージェントは、人間が71%の正解率を記録した場合に57%の正解率しか達成できませんでした。リリース前には評価プロセスが行われ、その後毎週3つの数値がチェックされています。"
     },
     {
-      "id": 12,
+      "id": 11,
       "group": "others",
       "score": 85,
       "category": "AI PM",
@@ -178,7 +164,7 @@
       "summary_ja": "今すぐ視聴（39分）｜🎙️ ニック・メイヒュ（Metaview）が、クロード・コード（Claude Code）の設定方法、MCPコネクタ（MCP Connector）、およびSlackエージェント（Slack Agent）について解説します。これらの取り組みにより、彼の会社ではAIの導入率が1年未満で20％未満から90％にまで急増しました。"
     },
     {
-      "id": 13,
+      "id": 12,
       "group": "others",
       "score": 85,
       "category": "AI PM",
@@ -194,23 +180,77 @@
       "summary_ja": "チームがChatGPT、Claude、Gemini、Muse向けに製品をどのように設計しているか。Figma、Notion、HubSpot、Coinbaseなどから40件以上の実際の事例を紹介。"
     },
     {
+      "id": 13,
+      "group": "others",
+      "score": 70,
+      "category": "プロダクト戦略",
+      "title": "AI機能より先に、開く速さと字の大きさだった｜物語で学ぶプロダクトづくり 第15回「やる順番を決める」",
+      "source": "note ハッシュタグ:プロダクトマネジメント",
+      "date": "2026-12-15",
+      "lang": "JP",
+      "url": "https://note.com/matsuno_hiroshi/n/nd46faeab0785",
+      "triage_reason": "実務的な優先順位決定の洞察が含まれる",
+      "translate_status": "not_needed",
+      "summary": ""
+    },
+    {
       "id": 14,
       "group": "others",
-      "score": 85,
-      "category": "AI PM",
-      "title": "I Agentified My Entire Customer Feedback Loop, with Atlassian Principal AI PM Avinoam Zelenko",
-      "source": "Product Growth (Aakash Gupta)",
-      "date": "2026-12-08",
-      "lang": "EN",
-      "url": "https://www.news.aakashg.com/p/automate-customer-feedback-loop",
-      "triage_reason": "AIを活用したフィードバックプロセスの実務事例",
-      "translate_status": "done",
-      "summary": "",
-      "title_ja": "私は、AtlassianのAIプロダクトマネージャーであるAvinoam Zelenkoの協力を得て、顧客フィードバックの全プロセスを自動化しました。",
-      "summary_ja": "Atlassianのプロダクトマネージャーであるアヴィノアム・ゼレンコは、3つの自動化ルールと2人のエージェントを活用して、顧客からのあらゆるフィードバックを電話連絡、要約、および週次テーマレポートに変換しています。"
+      "score": 70,
+      "category": "プロダクト戦略",
+      "title": "顧客の声が、プロダクトに届かないのはなぜか",
+      "source": "note ハッシュタグ:プロダクトマネジメント",
+      "date": "2026-12-15",
+      "lang": "JP",
+      "url": "https://note.com/nicky2480/n/n6a5888403643",
+      "triage_reason": "顧客理解の実務的課題を掘り下げたが、解決策に乏しい",
+      "translate_status": "not_needed",
+      "summary": ""
     },
     {
       "id": 15,
+      "group": "others",
+      "score": 70,
+      "category": "プロダクト戦略",
+      "title": "専任の職か、兼ねる役割か。PMM の持ち方を、AI どうしの議論を聴いて考える",
+      "source": "note ハッシュタグ:プロダクトマネジメント",
+      "date": "2026-12-15",
+      "lang": "JP",
+      "url": "https://note.com/velopont/n/n56531887a6b5",
+      "triage_reason": "AIを活用したプロダクトマーケティングの未来像を考察するが、実務的な深い分析に欠ける",
+      "translate_status": "not_needed",
+      "summary": ""
+    },
+    {
+      "id": 16,
+      "group": "others",
+      "score": 70,
+      "category": "AI PM",
+      "title": "チャームの出現でAIとデバイスの環境はどうかわるか？",
+      "source": "note 深津貴之 (fladdict)",
+      "date": "2026-12-15",
+      "lang": "JP",
+      "url": "https://note.com/fladdict/n/n5022f1fbfe3c",
+      "triage_reason": "AIデバイスの市場変化を分析した実務的考察",
+      "translate_status": "not_needed",
+      "summary": ""
+    },
+    {
+      "id": 17,
+      "group": "others",
+      "score": 70,
+      "category": "AI PM",
+      "title": "【AI創作🤖_教官】プロダクトアウトは悪なのか――顧客の声だけで未来を決めるなァァァ！！",
+      "source": "note ハッシュタグ:プロダクトマネジメント",
+      "date": "2026-12-14",
+      "lang": "JP",
+      "url": "https://note.com/radenosu/n/n382ab499e314",
+      "triage_reason": "AIとプロダクトアウトの議論だが分析が浅い",
+      "translate_status": "not_needed",
+      "summary": ""
+    },
+    {
+      "id": 18,
       "group": "others",
       "score": 70,
       "category": "プロダクト戦略",
@@ -224,7 +264,23 @@
       "summary": ""
     },
     {
-      "id": 16,
+      "id": 19,
+      "group": "others",
+      "score": 70,
+      "category": "AI PM",
+      "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+      "source": "Hacker News",
+      "date": "2026-12-14",
+      "lang": "EN",
+      "url": "https://news.ycombinator.com/item?id=50891739",
+      "triage_reason": "AIエージェント間の通信技術の実装とその意義を解説",
+      "translate_status": "done",
+      "summary": "",
+      "title_ja": "HN Launch: AgentJam (YC W25) – あなたのエージェントがウェブ上のどのエージェントとも通信できるようになります。",
+      "summary_ja": "ポイント：81、コメント：45"
+    },
+    {
+      "id": 20,
       "group": "others",
       "score": 70,
       "category": "キャリア・組織",
@@ -238,7 +294,7 @@
       "summary": ""
     },
     {
-      "id": 17,
+      "id": 21,
       "group": "others",
       "score": 70,
       "category": "プロダクト戦略",
@@ -252,7 +308,7 @@
       "summary": ""
     },
     {
-      "id": 18,
+      "id": 22,
       "group": "others",
       "score": 70,
       "category": "B2B SaaS",
@@ -266,7 +322,7 @@
       "summary": ""
     },
     {
-      "id": 19,
+      "id": 23,
       "group": "others",
       "score": 70,
       "category": "AI PM",
@@ -280,66 +336,6 @@
       "summary": "",
       "title_ja": "GPT-6.2は本当に嫌いだった。しかしGPT-6.3の「Astra」によって考えが変わった。",
       "summary_ja": "今すぐ視聴（34分）| 🎙️ GPT-6.3 Astraの実際の使用レビュー：Codex Persistent Modeの活用、70個のサブエージェントが一晩で約25万行のコードを削除する様子、コードのみを使って制作されたBlenderアニメーション、そしてOpen…"
-    },
-    {
-      "id": 20,
-      "group": "others",
-      "score": 70,
-      "category": "キャリア・組織",
-      "title": "The Honest Math on Becoming a Founder as a Product Executive",
-      "source": "The Skip",
-      "date": "2026-12-11",
-      "lang": "EN",
-      "url": "https://theskip.substack.com/p/the-honest-math-on-becoming-a-founder",
-      "triage_reason": "PMのキャリア選択と起業の実務的考察",
-      "translate_status": "done",
-      "summary": "",
-      "title_ja": "プロダクトエグゼクティブとして起業家になるための真実の道筋",
-      "summary_ja": "あるCPO（チーフプロダクトオフィサー）の収益・コスト、そしてなぜ大手テクノロジー企業が彼を欲しがったのか"
-    },
-    {
-      "id": 21,
-      "group": "others",
-      "score": 70,
-      "category": "プロダクト戦略",
-      "title": "【情シス×MDM運用】DDM（宣言型デバイス管理）移行で見えた課題と対応策 — Jamf Pro Blueprintsの場合",
-      "source": "Sansan Builders Box",
-      "date": "2026-12-08",
-      "lang": "JP",
-      "url": "https://buildersbox.corp-sansan.com/entry/2026/12/08/110000",
-      "triage_reason": "MDMからDDMへの移行に関する実務的洞察",
-      "translate_status": "not_needed",
-      "summary": ""
-    },
-    {
-      "id": 22,
-      "group": "others",
-      "score": 70,
-      "category": "キャリア・組織",
-      "title": "The management training you never got",
-      "source": "Lenny's Newsletter",
-      "date": "2026-12-08",
-      "lang": "EN",
-      "url": "https://www.lennysnewsletter.com/p/the-management-training-you-never",
-      "triage_reason": "マネジメントスキルのフレームワークを提示し、キャリア形成に役立つ",
-      "translate_status": "done",
-      "summary": "",
-      "title_ja": "あなたが一度も受けることのなかったマネジメントトレーニング…",
-      "summary_ja": "「マネジメント・プリズム（Management Prism）」をご紹介します。これは、優れたマネージャーになるために必要なスキル、戦略、そしてビジョンを評価するための9つの質問から構成されています。"
-    },
-    {
-      "id": 23,
-      "group": "others",
-      "score": 65,
-      "category": "プロダクト戦略",
-      "title": "エンジニアに信頼されるPdMになるために、私はシステム構成図を書いた",
-      "source": "Zenn トピック:プロダクトマネジメント",
-      "date": "2026-12-14",
-      "lang": "JP",
-      "url": "https://zenn.dev/softbank/articles/1ad6f9bea41ecc",
-      "triage_reason": "実務経験に基づくプロダクト戦略の実例を含むが分析が浅い",
-      "translate_status": "not_needed",
-      "summary": ""
     }
   ]
 }

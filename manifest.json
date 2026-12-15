@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "generated_at": "2026-12-16T07:44:50+09:00",
+  "latest_period": "2026-12",
+  "total_articles": 89,
+  "periods": [
+    {
+      "period": "2026-12",
+      "file": "feed/feed-2026-12.json",
+      "period_start": "2026-12-01",
+      "period_end": "2027-01-01",
+      "count": 89,
+      "bytes": 57040,
+      "generated_at": "2026-12-16T07:44:50+09:00"
+    }
+  ]
+}
