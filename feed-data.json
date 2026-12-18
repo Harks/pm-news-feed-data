@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-18T07:51:24+09:00",
-  "period_start": "2026-12-11",
-  "period_end": "2026-12-18",
+  "generated_at": "2026-12-19T06:44:17+09:00",
+  "period_start": "2026-12-12",
+  "period_end": "2026-12-19",
   "articles": [
     {
       "id": 1,
       "group": "final",
       "score": 85,
       "category": "AI PM",
-      "title": "「AIで空いたエンジニアは1人で外で稼げる」は幻想。2人チーム倍速の先にあった誤算『チームトポロジー』",
+      "title": "AIを導入するなら、組織のつくり方から考え直す：これからのチームと働き方",
       "source": "note ハッシュタグ:プロダクトマネジメント",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "lang": "JP",
-      "url": "https://note.com/gentle_squid1927/n/n4f57d8c7b5b8",
-      "triage_reason": "AI開発チーム設計の実務的洞察と課題を明らかに",
+      "url": "https://note.com/synapse_vector/n/nbc9efac1dfe7",
+      "triage_reason": "AI導入と組織設計の関係を実務的に掘り下げた分析",
       "translate_status": "not_needed",
       "summary": ""
     },
@@ -35,6 +35,20 @@
       "id": 3,
       "group": "final",
       "score": 85,
+      "category": "AI PM",
+      "title": "「AIで空いたエンジニアは1人で外で稼げる」は幻想。2人チーム倍速の先にあった誤算『チームトポロジー』",
+      "source": "note ハッシュタグ:プロダクトマネジメント",
+      "date": "2026-12-17",
+      "lang": "JP",
+      "url": "https://note.com/gentle_squid1927/n/n4f57d8c7b5b8",
+      "triage_reason": "AI開発チーム設計の実務的洞察と課題を明らかに",
+      "translate_status": "not_needed",
+      "summary": ""
+    },
+    {
+      "id": 4,
+      "group": "final",
+      "score": 85,
       "category": "プロダクト戦略",
       "title": "失敗理由の数字はどう読むか ― 70%と43%を混ぜると判断を間違える",
       "source": "Zenn トピック:プロダクトマネジメント",
@@ -46,7 +60,7 @@
       "summary": ""
     },
     {
-      "id": 4,
+      "id": 5,
       "group": "final",
       "score": 85,
       "category": "プロダクト戦略",
@@ -60,7 +74,7 @@
       "summary": ""
     },
     {
-      "id": 5,
+      "id": 6,
       "group": "final",
       "score": 85,
       "category": "プロダクト戦略",
@@ -74,7 +88,7 @@
       "summary": ""
     },
     {
-      "id": 6,
+      "id": 7,
       "group": "final",
       "score": 85,
       "category": "AI PM",
@@ -84,20 +98,6 @@
       "lang": "JP",
       "url": "https://zenn.dev/esperanza/articles/auto-20261211-181142",
       "triage_reason": "エッジAI開発における検証コストの課題と自動化手法を実務的に解説",
-      "translate_status": "not_needed",
-      "summary": ""
-    },
-    {
-      "id": 7,
-      "group": "final",
-      "score": 85,
-      "category": "プロダクト戦略",
-      "title": "【図解】「リリース前チェックをAIに回します」←これ何？離陸前チェックリストの話",
-      "source": "Zenn トピック:productmanagement",
-      "date": "2026-12-11",
-      "lang": "JP",
-      "url": "https://zenn.dev/hrn_dev_work/articles/ai-release-check-meeting-guide",
-      "triage_reason": "AI活用とリリースプロセスの実務的考察が含まれる",
       "translate_status": "not_needed",
       "summary": ""
     },
@@ -118,14 +118,14 @@
     {
       "id": 9,
       "group": "final",
-      "score": 80,
+      "score": 75,
       "category": "AI PM",
-      "title": "AIで作る機能は使われるか？ 2つの確認とストーリーマップ",
-      "source": "note ハッシュタグ:プロダクトマネジメント",
-      "date": "2026-12-16",
+      "title": "AIチーム駆動開発：AIを開発リーダーに任命してみた",
+      "source": "Qiita タグ:プロダクトマネジメント",
+      "date": "2026-12-18",
       "lang": "JP",
-      "url": "https://note.com/koromo_llm/n/n9d408b83cee6",
-      "triage_reason": "AI導入時のプロダクト開発の基本的課題を実務的視点で解説",
+      "url": "https://qiita.com/goataka/items/bd385374905fe88d0ce2",
+      "triage_reason": "AI開発プロセス改善の実務的考察",
       "translate_status": "not_needed",
       "summary": ""
     },
@@ -161,20 +161,6 @@
       "id": 12,
       "group": "final",
       "score": 75,
-      "category": "プロダクト戦略",
-      "title": "施策の見直しとは？続ける・変える・やめるを決める4ステップ",
-      "source": "note ハッシュタグ:プロダクトマネジメント",
-      "date": "2026-12-16",
-      "lang": "JP",
-      "url": "https://note.com/muture/n/n9bc497f0f9bf",
-      "triage_reason": "施策見直しの実務手順を紹介。PM実務に即した実用的な内容",
-      "translate_status": "not_needed",
-      "summary": ""
-    },
-    {
-      "id": 13,
-      "group": "final",
-      "score": 75,
       "category": "AI PM",
       "title": "AI時代におけるPdMのドキュメンテーション技術",
       "source": "Zenn トピック:プロダクトマネジメント",
@@ -184,6 +170,22 @@
       "triage_reason": "AI時代におけるドキュメンテーション技術の実務的考察",
       "translate_status": "not_needed",
       "summary": ""
+    },
+    {
+      "id": 13,
+      "group": "others",
+      "score": 85,
+      "category": "プロダクト戦略",
+      "title": "Software Factories in Practice",
+      "source": "Department of Product",
+      "date": "2026-12-18",
+      "lang": "EN",
+      "url": "https://departmentofproduct.substack.com/p/software-factories-in-practice",
+      "triage_reason": "実務例を多数含むプロダクト戦略の実践的解説",
+      "translate_status": "done",
+      "summary": "",
+      "title_ja": "実践におけるソフトウェアファクトリー",
+      "summary_ja": "ソフトウェアファクトリーとは何か、そして企業は実際にどのようにそれを活用しているのでしょうか？Slack、Ramp、Linear、GitLabなどの企業からの35件以上の事例を交えて解説します。"
     },
     {
       "id": 14,
@@ -237,6 +239,34 @@
       "id": 17,
       "group": "others",
       "score": 70,
+      "category": "プロダクト戦略",
+      "title": "AIの時代に、人の意思はどこに宿るのか",
+      "source": "note ハッシュタグ:プロダクトマネジメント",
+      "date": "2026-12-18",
+      "lang": "JP",
+      "url": "https://note.com/nicky2480/n/neb82a53a52c8",
+      "triage_reason": "AI時代における人の意思の重要性を問い直す戦略的考察",
+      "translate_status": "not_needed",
+      "summary": ""
+    },
+    {
+      "id": 18,
+      "group": "others",
+      "score": 70,
+      "category": "AI PM",
+      "title": "Gemini新音声AIが「無音」でも課金する理由。2モデルの決定的な違い",
+      "source": "note ハッシュタグ:プロダクトマネジメント",
+      "date": "2026-12-18",
+      "lang": "JP",
+      "url": "https://note.com/spikek/n/n4c528ddd829f",
+      "triage_reason": "AI音声サービスの課金仕組みと実務での使い分けを解説",
+      "translate_status": "not_needed",
+      "summary": ""
+    },
+    {
+      "id": 19,
+      "group": "others",
+      "score": 70,
       "category": "キャリア・組織",
       "title": "企業のPdM研修、受講前に決めたい3つのこと",
       "source": "note ハッシュタグ:プロダクトマネジメント",
@@ -248,7 +278,7 @@
       "summary": ""
     },
     {
-      "id": 18,
+      "id": 20,
       "group": "others",
       "score": 70,
       "category": "プロダクト戦略",
@@ -262,7 +292,7 @@
       "summary": ""
     },
     {
-      "id": 19,
+      "id": 21,
       "group": "others",
       "score": 70,
       "category": "AI PM",
@@ -276,7 +306,7 @@
       "summary": ""
     },
     {
-      "id": 20,
+      "id": 22,
       "group": "others",
       "score": 70,
       "category": "プロダクト戦略",
@@ -290,32 +320,20 @@
       "summary": ""
     },
     {
-      "id": 22,
-      "group": "others",
-      "score": 70,
-      "category": "プロダクト戦略",
-      "title": "その「能力差」は、コンテキスト格差かもしれない",
-      "source": "note ハッシュタグ:プロダクトマネジメント",
-      "date": "2026-12-16",
-      "lang": "JP",
-      "url": "https://note.com/tkazuo1984/n/n365b53c62bc2",
-      "triage_reason": "プロダクト意思決定の背景と優先順位の判断が示されている",
-      "translate_status": "not_needed",
-      "summary": ""
-    },
-    {
       "id": 23,
       "group": "others",
       "score": 70,
       "category": "プロダクト戦略",
-      "title": "一番詳しいPMが、ボトルネックになる。顧客理解をチーム全員のものに",
-      "source": "note ハッシュタグ:プロダクトマネジメント",
-      "date": "2026-12-16",
-      "lang": "JP",
-      "url": "https://note.com/ingktks7/n/n52fe9e55f5ca",
-      "triage_reason": "PMの役割変化とAI時代の戦略的考察",
-      "translate_status": "not_needed",
-      "summary": ""
+      "title": "The Rise of the Full-Stack Builder",
+      "source": "Product Growth (Aakash Gupta)",
+      "date": "2026-12-17",
+      "lang": "EN",
+      "url": "https://www.news.aakashg.com/p/product-builder-keynote",
+      "triage_reason": "PMとエンジニアの統合戦略を実務的に解説",
+      "translate_status": "done",
+      "summary": "",
+      "title_ja": "フルスタック開発者の台頭",
+      "summary_ja": "OpseraのAI-SDLCサミットでの最後の基調講演では、プロダクトマネージャー（PM）、デザイナー、エンジニアがどのようにして製品開発プロセスに統合されるかについて説明しました。また、月曜日から使用するチーム向けの運用システム（Team OS）についても紹介しました。"
     }
   ]
 }
