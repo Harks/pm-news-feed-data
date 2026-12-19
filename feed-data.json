@@ -1,10 +1,38 @@
 {
-  "generated_at": "2026-12-19T06:44:17+09:00",
-  "period_start": "2026-12-12",
-  "period_end": "2026-12-19",
+  "generated_at": "2026-12-20T06:33:06+09:00",
+  "period_start": "2026-12-13",
+  "period_end": "2026-12-20",
   "articles": [
     {
       "id": 1,
+      "group": "final",
+      "score": 85,
+      "category": "プロダクト戦略",
+      "title": "使われるのに儲からない ― ビジネスモデルが立たずに終わった8件の共通点",
+      "source": "Zenn トピック:プロダクトマネジメント",
+      "date": "2026-12-19",
+      "lang": "JP",
+      "url": "https://zenn.dev/shogithub/articles/893b2b452d5a21",
+      "triage_reason": "失敗事例の分析でビジネスモデルの共通点を明らかにしている",
+      "translate_status": "not_needed",
+      "summary": ""
+    },
+    {
+      "id": 2,
+      "group": "final",
+      "score": 85,
+      "category": "AI PM",
+      "title": "お菓子を銃と誤認した監視AI、99%誤報の裏にある現場の設計ミスと教訓",
+      "source": "note ハッシュタグ:プロダクトマネジメント",
+      "date": "2026-12-19",
+      "lang": "JP",
+      "url": "https://note.com/spikek/n/n4ddae12968a7",
+      "triage_reason": "AI誤認事例からPMの設計ミスと教訓を提示",
+      "translate_status": "not_needed",
+      "summary": ""
+    },
+    {
+      "id": 3,
       "group": "final",
       "score": 85,
       "category": "AI PM",
@@ -18,7 +46,7 @@
       "summary": ""
     },
     {
-      "id": 2,
+      "id": 4,
       "group": "final",
       "score": 85,
       "category": "AI PM",
@@ -32,21 +60,7 @@
       "summary": ""
     },
     {
-      "id": 3,
-      "group": "final",
-      "score": 85,
-      "category": "AI PM",
-      "title": "「AIで空いたエンジニアは1人で外で稼げる」は幻想。2人チーム倍速の先にあった誤算『チームトポロジー』",
-      "source": "note ハッシュタグ:プロダクトマネジメント",
-      "date": "2026-12-17",
-      "lang": "JP",
-      "url": "https://note.com/gentle_squid1927/n/n4f57d8c7b5b8",
-      "triage_reason": "AI開発チーム設計の実務的洞察と課題を明らかに",
-      "translate_status": "not_needed",
-      "summary": ""
-    },
-    {
-      "id": 4,
+      "id": 5,
       "group": "final",
       "score": 85,
       "category": "プロダクト戦略",
@@ -60,7 +74,7 @@
       "summary": ""
     },
     {
-      "id": 5,
+      "id": 6,
       "group": "final",
       "score": 85,
       "category": "プロダクト戦略",
@@ -74,7 +88,7 @@
       "summary": ""
     },
     {
-      "id": 6,
+      "id": 7,
       "group": "final",
       "score": 85,
       "category": "プロダクト戦略",
@@ -88,7 +102,7 @@
       "summary": ""
     },
     {
-      "id": 7,
+      "id": 8,
       "group": "final",
       "score": 85,
       "category": "AI PM",
@@ -102,7 +116,7 @@
       "summary": ""
     },
     {
-      "id": 8,
+      "id": 9,
       "group": "final",
       "score": 80,
       "category": "プロダクト戦略",
@@ -116,7 +130,7 @@
       "summary": ""
     },
     {
-      "id": 9,
+      "id": 10,
       "group": "final",
       "score": 75,
       "category": "AI PM",
@@ -130,7 +144,7 @@
       "summary": ""
     },
     {
-      "id": 10,
+      "id": 11,
       "group": "final",
       "score": 75,
       "category": "プロダクト戦略",
@@ -140,20 +154,6 @@
       "lang": "JP",
       "url": "https://note.com/muture/n/n092b0dfd8c6a",
       "triage_reason": "大企業PMの実務手順を具体的に解説した実践的な記事",
-      "translate_status": "not_needed",
-      "summary": ""
-    },
-    {
-      "id": 11,
-      "group": "final",
-      "score": 75,
-      "category": "プロダクト戦略",
-      "title": "PMFに「🔥バーニングニーズ」は本当に必要か？ 〜「当たり前の不便」に気づかせる、もうひとつの課題の探り方〜",
-      "source": "note ハッシュタグ:プロダクトマネジメント",
-      "date": "2026-12-17",
-      "lang": "JP",
-      "url": "https://note.com/jouyukawa/n/n172c52153e71",
-      "triage_reason": "PMFとバーニングニーズの議論に価値あり、実務に即した考察",
       "translate_status": "not_needed",
       "summary": ""
     },
@@ -206,18 +206,18 @@
     {
       "id": 15,
       "group": "others",
-      "score": 85,
-      "category": "AI PM",
-      "title": "The Ultimate Guide to Cutting Your AI Bill",
+      "score": 75,
+      "category": "プロダクト戦略",
+      "title": "How to Build a Software Factory as a PM",
       "source": "Product Growth (Aakash Gupta)",
-      "date": "2026-12-12",
+      "date": "2026-12-19",
       "lang": "EN",
-      "url": "https://www.news.aakashg.com/p/how-to-cut-your-ai-bill",
-      "triage_reason": "AIコスト削減の実務的アドバイスと分析が含まれる",
+      "url": "https://www.news.aakashg.com/p/sentry-software-factory",
+      "triage_reason": "PMがソフトウェアファクトリー構築の戦略を実践的に解説",
       "translate_status": "done",
       "summary": "",
-      "title_ja": "AI関連の費用を削減するための究極のガイド",
-      "summary_ja": "200ドルのプランを利用した場合、Claude Codeを30日間使用するにあたる費用は5,929ドルと見積もりました。以下に、AI関連の請求額を基準値として把握する方法、および品質を損なうことなくその費用を削減できる6つの手段をご紹介します。"
+      "title_ja": "PM（プロダクトマネージャー）としてソフトウェアファクトリーを構築する方法",
+      "summary_ja": "PMとしてソフトウェアファクトリーを構築する方法：戦略の立て方、優先順位の決定、プロトタイプの作成、コードの開発、実際のバグの発見と対処――さらにClaude Codeを活用した開発プロセスも紹介します。"
     },
     {
       "id": 16,
@@ -240,6 +240,48 @@
       "group": "others",
       "score": 70,
       "category": "プロダクト戦略",
+      "title": "議事録に埋もれていた「地味な要望」から作った機能が、いちばん評判がよかった話",
+      "source": "Qiita タグ:プロダクトマネジメント",
+      "date": "2026-12-19",
+      "lang": "JP",
+      "url": "https://qiita.com/fe1ix/items/60a1c83df8bd314f7021",
+      "triage_reason": "過去の議事録から要望を抽出し、機能開発に活かした実務事例",
+      "translate_status": "not_needed",
+      "summary": ""
+    },
+    {
+      "id": 18,
+      "group": "others",
+      "score": 70,
+      "category": "プロダクト戦略",
+      "title": "■要約≪作る、試す、正す≫",
+      "source": "note ハッシュタグ:プロダクトマネジメント",
+      "date": "2026-12-19",
+      "lang": "JP",
+      "url": "https://note.com/matsu805/n/n874f0d4bd53d",
+      "triage_reason": "アジャイルとPMの実践書要約で実務に役立つ",
+      "translate_status": "not_needed",
+      "summary": ""
+    },
+    {
+      "id": 19,
+      "group": "others",
+      "score": 70,
+      "category": "プロダクト戦略",
+      "title": "AI PdMって、何をしている人? ― 分析から企画へ越境して",
+      "source": "note ハッシュタグ:プロダクトマネジメント",
+      "date": "2026-12-19",
+      "lang": "JP",
+      "url": "https://note.com/shun1_log/n/n737e6b1e589a",
+      "triage_reason": "AI PdMの役割と転換点を実務的に解説",
+      "translate_status": "not_needed",
+      "summary": ""
+    },
+    {
+      "id": 20,
+      "group": "others",
+      "score": 70,
+      "category": "プロダクト戦略",
       "title": "AIの時代に、人の意思はどこに宿るのか",
       "source": "note ハッシュタグ:プロダクトマネジメント",
       "date": "2026-12-18",
@@ -250,7 +292,7 @@
       "summary": ""
     },
     {
-      "id": 18,
+      "id": 21,
       "group": "others",
       "score": 70,
       "category": "AI PM",
@@ -264,7 +306,7 @@
       "summary": ""
     },
     {
-      "id": 19,
+      "id": 22,
       "group": "others",
       "score": 70,
       "category": "キャリア・組織",
@@ -278,7 +320,7 @@
       "summary": ""
     },
     {
-      "id": 20,
+      "id": 23,
       "group": "others",
       "score": 70,
       "category": "プロダクト戦略",
@@ -290,50 +332,6 @@
       "triage_reason": "プロダクトマネジメントの比喩的表現だが実務的洞察不足",
       "translate_status": "not_needed",
       "summary": ""
-    },
-    {
-      "id": 21,
-      "group": "others",
-      "score": 70,
-      "category": "AI PM",
-      "title": "仕様書、白紙のまま半日溶けてない？AIに叩き台を作らせて「直すところから始める」プロンプト5選",
-      "source": "note ハッシュタグ:プロダクトマネジメント",
-      "date": "2026-12-17",
-      "lang": "JP",
-      "url": "https://note.com/posicomyu/n/n259979d05a54",
-      "triage_reason": "AIを活用した仕様書作成の実務アドバイス",
-      "translate_status": "not_needed",
-      "summary": ""
-    },
-    {
-      "id": 22,
-      "group": "others",
-      "score": 70,
-      "category": "プロダクト戦略",
-      "title": "Bill One 機械学習基盤の本番DB同期パイプラインをリアーキテクチャし、AlloyDB に移行してクエリが数十倍速くなった話",
-      "source": "Sansan Builders Box",
-      "date": "2026-12-17",
-      "lang": "JP",
-      "url": "https://buildersbox.corp-sansan.com/entry/2026/12/17/110000",
-      "triage_reason": "パイプライン改善の実務経験共有でPMの実務に参考になる",
-      "translate_status": "not_needed",
-      "summary": ""
-    },
-    {
-      "id": 23,
-      "group": "others",
-      "score": 70,
-      "category": "プロダクト戦略",
-      "title": "The Rise of the Full-Stack Builder",
-      "source": "Product Growth (Aakash Gupta)",
-      "date": "2026-12-17",
-      "lang": "EN",
-      "url": "https://www.news.aakashg.com/p/product-builder-keynote",
-      "triage_reason": "PMとエンジニアの統合戦略を実務的に解説",
-      "translate_status": "done",
-      "summary": "",
-      "title_ja": "フルスタック開発者の台頭",
-      "summary_ja": "OpseraのAI-SDLCサミットでの最後の基調講演では、プロダクトマネージャー（PM）、デザイナー、エンジニアがどのようにして製品開発プロセスに統合されるかについて説明しました。また、月曜日から使用するチーム向けの運用システム（Team OS）についても紹介しました。"
     }
   ]
 }
