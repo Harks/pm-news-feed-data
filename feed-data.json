@@ -1,10 +1,24 @@
 {
-  "generated_at": "2026-12-20T06:33:06+09:00",
-  "period_start": "2026-12-13",
-  "period_end": "2026-12-20",
+  "generated_at": "2026-12-21T07:10:25+09:00",
+  "period_start": "2026-12-14",
+  "period_end": "2026-12-21",
   "articles": [
     {
       "id": 1,
+      "group": "final",
+      "score": 85,
+      "category": "プロダクト戦略",
+      "title": "なぜ便利な製品が現場に定着しないのか？2億の失敗から学んだ視点",
+      "source": "note ハッシュタグ:プロダクトマネジメント",
+      "date": "2026-12-20",
+      "lang": "JP",
+      "url": "https://note.com/yuka_guate/n/nd57d79e1313c",
+      "triage_reason": "現場での実装・定着に関する実務的洞察が含まれる",
+      "translate_status": "not_needed",
+      "summary": ""
+    },
+    {
+      "id": 2,
       "group": "final",
       "score": 85,
       "category": "プロダクト戦略",
@@ -18,7 +32,7 @@
       "summary": ""
     },
     {
-      "id": 2,
+      "id": 3,
       "group": "final",
       "score": 85,
       "category": "AI PM",
@@ -32,7 +46,7 @@
       "summary": ""
     },
     {
-      "id": 3,
+      "id": 4,
       "group": "final",
       "score": 85,
       "category": "AI PM",
@@ -46,7 +60,7 @@
       "summary": ""
     },
     {
-      "id": 4,
+      "id": 5,
       "group": "final",
       "score": 85,
       "category": "AI PM",
@@ -60,7 +74,7 @@
       "summary": ""
     },
     {
-      "id": 5,
+      "id": 6,
       "group": "final",
       "score": 85,
       "category": "プロダクト戦略",
@@ -74,7 +88,7 @@
       "summary": ""
     },
     {
-      "id": 6,
+      "id": 7,
       "group": "final",
       "score": 85,
       "category": "プロダクト戦略",
@@ -88,77 +102,7 @@
       "summary": ""
     },
     {
-      "id": 7,
-      "group": "final",
-      "score": 85,
-      "category": "プロダクト戦略",
-      "title": "作る前に止まるためのチェックリスト ― 需要を検証せず作り込んだSaaSの失敗から",
-      "source": "Zenn トピック:プロダクトマネジメント",
-      "date": "2026-12-13",
-      "lang": "JP",
-      "url": "https://zenn.dev/shogithub/articles/b3547dcf3bd4c1",
-      "triage_reason": "失敗事例の分析とチェックリストがPM戦略に深く関連",
-      "translate_status": "not_needed",
-      "summary": ""
-    },
-    {
       "id": 8,
-      "group": "final",
-      "score": 85,
-      "category": "AI PM",
-      "title": "エッジAIの実機検証を自動化：HILテスト×LLMによるテストシナリオ生成",
-      "source": "Zenn トピック:productmanagement",
-      "date": "2026-12-13",
-      "lang": "JP",
-      "url": "https://zenn.dev/esperanza/articles/auto-20261211-181142",
-      "triage_reason": "エッジAI開発における検証コストの課題と自動化手法を実務的に解説",
-      "translate_status": "not_needed",
-      "summary": ""
-    },
-    {
-      "id": 9,
-      "group": "final",
-      "score": 80,
-      "category": "プロダクト戦略",
-      "title": "集客にも利用にも効くのに、なぜ企画に上がらない？「つなぎのコンテンツ」の考え方",
-      "source": "note ハッシュタグ:プロダクトマネジメント",
-      "date": "2026-12-17",
-      "lang": "JP",
-      "url": "https://note.com/ai_aibo/n/n653f7d10d283",
-      "triage_reason": "集客と利用のつながりを戦略的に考える実務的アプローチ",
-      "translate_status": "not_needed",
-      "summary": ""
-    },
-    {
-      "id": 10,
-      "group": "final",
-      "score": 75,
-      "category": "AI PM",
-      "title": "AIチーム駆動開発：AIを開発リーダーに任命してみた",
-      "source": "Qiita タグ:プロダクトマネジメント",
-      "date": "2026-12-18",
-      "lang": "JP",
-      "url": "https://qiita.com/goataka/items/bd385374905fe88d0ce2",
-      "triage_reason": "AI開発プロセス改善の実務的考察",
-      "translate_status": "not_needed",
-      "summary": ""
-    },
-    {
-      "id": 11,
-      "group": "final",
-      "score": 75,
-      "category": "プロダクト戦略",
-      "title": "大企業のプロダクトマネジメント はじめの一歩：情報集めと調整",
-      "source": "note ハッシュタグ:プロダクトマネジメント",
-      "date": "2026-12-17",
-      "lang": "JP",
-      "url": "https://note.com/muture/n/n092b0dfd8c6a",
-      "triage_reason": "大企業PMの実務手順を具体的に解説した実践的な記事",
-      "translate_status": "not_needed",
-      "summary": ""
-    },
-    {
-      "id": 12,
       "group": "final",
       "score": 75,
       "category": "AI PM",
@@ -172,7 +116,7 @@
       "summary": ""
     },
     {
-      "id": 13,
+      "id": 9,
       "group": "others",
       "score": 85,
       "category": "プロダクト戦略",
@@ -188,7 +132,7 @@
       "summary_ja": "ソフトウェアファクトリーとは何か、そして企業は実際にどのようにそれを活用しているのでしょうか？Slack、Ramp、Linear、GitLabなどの企業からの35件以上の事例を交えて解説します。"
     },
     {
-      "id": 14,
+      "id": 10,
       "group": "others",
       "score": 85,
       "category": "AI PM",
@@ -204,7 +148,7 @@
       "summary_ja": "🧠 エージェンシー型オントロジー（agent-based ontologies）とは何か、その仕組み、そしてどのように作成するか。Netflix、Databricks、Snowflakeなどの実際の事例も紹介します。"
     },
     {
-      "id": 15,
+      "id": 11,
       "group": "others",
       "score": 75,
       "category": "プロダクト戦略",
@@ -220,7 +164,7 @@
       "summary_ja": "PMとしてソフトウェアファクトリーを構築する方法：戦略の立て方、優先順位の決定、プロトタイプの作成、コードの開発、実際のバグの発見と対処――さらにClaude Codeを活用した開発プロセスも紹介します。"
     },
     {
-      "id": 16,
+      "id": 12,
       "group": "others",
       "score": 75,
       "category": "キャリア・組織",
@@ -234,6 +178,64 @@
       "summary": "",
       "title_ja": "プロダクトビルダー（Product Builder: PB）になるためのロードマップ",
       "summary_ja": "プロダクトマネージャー（PM）たちは製品開発者としての役割を果たしつつあります。誰が採用しているのか、給与水準はどのくらいか、実際の事例研究、インタビュー内容、そしてどんな経歴の人でも学べる12コースからなる学習ロードマップも紹介されています。"
+    },
+    {
+      "id": 13,
+      "group": "others",
+      "score": 70,
+      "category": "プロダクト戦略",
+      "title": "「摩擦ゼロのUX」はなぜ詰むのか ── 単一の最適解を返すAIを超える、3つの設計転換（pmconf 2026 大阪）",
+      "source": "Qiita タグ:プロダクトマネジメント",
+      "date": "2026-12-20",
+      "lang": "JP",
+      "url": "https://qiita.com/horiologist/items/8a65e4692db03b3ecdc5",
+      "triage_reason": "AI時代のUX設計に関する実践的考察",
+      "translate_status": "not_needed",
+      "summary": ""
+    },
+    {
+      "id": 14,
+      "group": "others",
+      "score": 70,
+      "category": "プロダクト戦略",
+      "title": "なぜアウディは、S5とRS5の変速機を共通化しなかったのか？",
+      "source": "note ハッシュタグ:プロダクトマネジメント",
+      "date": "2026-12-20",
+      "lang": "JP",
+      "url": "https://note.com/yutarotakah/n/n417ccb380536",
+      "triage_reason": "製品戦略の分析だが実務への応用が限定的",
+      "translate_status": "not_needed",
+      "summary": ""
+    },
+    {
+      "id": 15,
+      "group": "others",
+      "score": 70,
+      "category": "プロダクト戦略",
+      "title": "実プロダクトのコードで作るUIプロトタイピング",
+      "source": "Sansan Builders Box",
+      "date": "2026-12-20",
+      "lang": "JP",
+      "url": "https://buildersbox.corp-sansan.com/entry/2026/12/20/110000",
+      "triage_reason": "実務でのUIプロトタイピングの取り組みとその実装方法が紹介されている",
+      "translate_status": "not_needed",
+      "summary": ""
+    },
+    {
+      "id": 16,
+      "group": "others",
+      "score": 70,
+      "category": "AI PM",
+      "title": "🔵 OpenAI’s co-founder says “the best UI is no UI”",
+      "source": "Department of Product",
+      "date": "2026-12-20",
+      "lang": "EN",
+      "url": "https://departmentofproduct.substack.com/p/openais-co-founder-says-the-best",
+      "triage_reason": "AI UI戦略と技術的洞察が含まれる実務的記事",
+      "translate_status": "done",
+      "summary": "",
+      "title_ja": "🔵 OpenAIの共同創設者は「最良のユーザーインターフェース（UI）とは、UIが存在しないことだ」と述べている。",
+      "summary_ja": "さらに：「Tech Credit」の考案者であるクロード・コード氏が、テクノロジー・デビット（tech debt）の対義概念について解説。また、ストライプ（Stripe）の新たなデータによると、エンジニアではない人々もコードを書いていることが明らかになった。その他にも多数の情報がある。"
     },
     {
       "id": 17,
@@ -309,27 +311,27 @@
       "id": 22,
       "group": "others",
       "score": 70,
-      "category": "キャリア・組織",
-      "title": "企業のPdM研修、受講前に決めたい3つのこと",
-      "source": "note ハッシュタグ:プロダクトマネジメント",
+      "category": "プロダクト戦略",
+      "title": "Bill One 機械学習基盤の本番DB同期パイプラインをリアーキテクチャし、AlloyDB に移行してクエリが数十倍速くなった話",
+      "source": "Sansan Builders Box",
       "date": "2026-12-17",
       "lang": "JP",
-      "url": "https://note.com/pij/n/n2ec0821a5880",
-      "triage_reason": "PdM研修の選定ポイントを実務的視点で解説",
+      "url": "https://buildersbox.corp-sansan.com/entry/2026/12/17/110000",
+      "triage_reason": "パイプライン改善の実務経験共有でPMの実務に参考になる",
       "translate_status": "not_needed",
       "summary": ""
     },
     {
       "id": 23,
       "group": "others",
-      "score": 70,
-      "category": "プロダクト戦略",
-      "title": "サンタの仕事、実はプロダクトマネジメントだった？〜12月25日、絶対に延期できないリリース〜",
-      "source": "note ハッシュタグ:プロダクトマネジメント",
-      "date": "2026-12-17",
+      "score": 65,
+      "category": "B2B SaaS",
+      "title": "OpenVINOのCPU推論APIをKubernetesの共有ノードでホストする",
+      "source": "Sansan Builders Box",
+      "date": "2026-12-16",
       "lang": "JP",
-      "url": "https://note.com/aucl_engr_blog/n/n376d09a79b1e",
-      "triage_reason": "プロダクトマネジメントの比喩的表現だが実務的洞察不足",
+      "url": "https://buildersbox.corp-sansan.com/entry/2026/12/16/110000",
+      "triage_reason": "KubernetesでのCPU推論実装の実務事例",
       "translate_status": "not_needed",
       "summary": ""
     }
