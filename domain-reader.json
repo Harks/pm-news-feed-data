@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T09:21:31.107Z",
+  "updated_at": "2026-12-21T21:47:14.359Z",
   "domains": {
     "note.com": {
       "mode": "text",
@@ -31,6 +31,21 @@
       "mode": "text",
       "checked_at": "2026-12-21T09:20:52.848Z",
       "sample_url": "https://buildersbox.corp-sansan.com/entry/2026/12/14/150000"
+    },
+    "producttalk.org": {
+      "mode": "page",
+      "checked_at": "2026-12-21T21:46:56.112Z",
+      "sample_url": "https://www.producttalk.org/where-discovery-starts-discussion-guide/"
+    },
+    "news.ycombinator.com": {
+      "mode": "page",
+      "checked_at": "2026-12-21T21:47:09.393Z",
+      "sample_url": "https://news.ycombinator.com/item?id=50891739"
+    },
+    "note.kotora.jp": {
+      "mode": "text",
+      "checked_at": "2026-12-21T21:47:14.359Z",
+      "sample_url": "https://note.kotora.jp/n/n7acf8df8f3da"
     }
   }
 }
