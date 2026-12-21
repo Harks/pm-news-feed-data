@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-21T09:21:31.107Z",
+  "domains": {
+    "note.com": {
+      "mode": "text",
+      "checked_at": "2026-12-21T09:20:28.584Z",
+      "sample_url": "https://note.com/yuka_guate/n/nd57d79e1313c"
+    },
+    "zenn.dev": {
+      "mode": "page",
+      "checked_at": "2026-12-21T09:20:41.438Z",
+      "sample_url": "https://zenn.dev/shogithub/articles/893b2b452d5a21"
+    },
+    "departmentofproduct.substack.com": {
+      "mode": "page",
+      "checked_at": "2026-12-21T09:21:05.438Z",
+      "sample_url": "https://departmentofproduct.substack.com/p/software-factories-in-practice"
+    },
+    "news.aakashg.com": {
+      "mode": "page",
+      "checked_at": "2026-12-21T09:21:18.404Z",
+      "sample_url": "https://www.news.aakashg.com/p/sentry-software-factory"
+    },
+    "qiita.com": {
+      "mode": "page",
+      "checked_at": "2026-12-21T09:21:31.107Z",
+      "sample_url": "https://qiita.com/horiologist/items/8a65e4692db03b3ecdc5"
+    },
+    "buildersbox.corp-sansan.com": {
+      "mode": "text",
+      "checked_at": "2026-12-21T09:20:52.848Z",
+      "sample_url": "https://buildersbox.corp-sansan.com/entry/2026/12/14/150000"
+    }
+  }
+}
