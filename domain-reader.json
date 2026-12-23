@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T21:47:14.359Z",
+  "updated_at": "2026-12-23T22:24:46.889Z",
   "domains": {
     "note.com": {
       "mode": "text",
@@ -46,6 +46,11 @@
       "mode": "text",
       "checked_at": "2026-12-21T21:47:14.359Z",
       "sample_url": "https://note.kotora.jp/n/n7acf8df8f3da"
+    },
+    "lennysnewsletter.com": {
+      "mode": "page",
+      "checked_at": "2026-12-23T22:24:46.889Z",
+      "sample_url": "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why"
     }
   }
 }
