@@ -1,24 +1,10 @@
 {
-  "generated_at": "2026-12-25T07:01:31+09:00",
-  "period_start": "2026-12-18",
-  "period_end": "2026-12-25",
+  "generated_at": "2026-12-26T07:01:30+09:00",
+  "period_start": "2026-12-19",
+  "period_end": "2026-12-26",
   "articles": [
     {
       "id": 1,
-      "group": "final",
-      "score": 80,
-      "category": "プロダクト戦略",
-      "title": "EventVueはなぜ死んだのか ― 「あると嬉しい」が「払う理由」にならなかった3年",
-      "source": "Zenn トピック:プロダクトマネジメント",
-      "date": "2026-12-22",
-      "lang": "JP",
-      "url": "https://zenn.dev/shogithub/articles/5739869fc221ad",
-      "triage_reason": "失敗事例の分析でプロダクト戦略の教訓を提供",
-      "translate_status": "not_needed",
-      "summary": ""
-    },
-    {
-      "id": 2,
       "group": "final",
       "score": 75,
       "category": "AI PM",
@@ -32,7 +18,7 @@
       "summary": ""
     },
     {
-      "id": 3,
+      "id": 2,
       "group": "final",
       "score": 75,
       "category": "プロダクト戦略",
@@ -46,7 +32,7 @@
       "summary": ""
     },
     {
-      "id": 8,
+      "id": 6,
       "group": "others",
       "score": 70,
       "category": "プロダクト戦略",
@@ -60,7 +46,7 @@
       "summary": ""
     },
     {
-      "id": 10,
+      "id": 7,
       "group": "others",
       "score": 70,
       "category": "プロダクト戦略",
@@ -74,7 +60,7 @@
       "summary": ""
     },
     {
-      "id": 11,
+      "id": 9,
       "group": "others",
       "score": 65,
       "category": "プロダクト戦略",
@@ -88,7 +74,7 @@
       "summary": ""
     },
     {
-      "id": 12,
+      "id": 10,
       "group": "others",
       "score": 65,
       "category": "B2B SaaS",
@@ -98,20 +84,6 @@
       "lang": "JP",
       "url": "https://buildersbox.corp-sansan.com/entry/2026/12/22/110000",
       "triage_reason": "実務でのAI導入とAPMの関連性があるが分析が浅い",
-      "translate_status": "not_needed",
-      "summary": ""
-    },
-    {
-      "id": 13,
-      "group": "others",
-      "score": 65,
-      "category": "プロダクト戦略",
-      "title": "作る前に決める ── 完了条件と画面案をプロダクト企画の立場から",
-      "source": "Qiita タグ:プロダクトマネジメント",
-      "date": "2026-12-22",
-      "lang": "JP",
-      "url": "https://qiita.com/o_mari/items/01271d04321d533fcd57",
-      "triage_reason": "企画段階での完了条件と画面案の考え方を実務的に解説",
       "translate_status": "not_needed",
       "summary": ""
     }
