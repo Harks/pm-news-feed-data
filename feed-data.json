@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T07:01:30+09:00",
-  "period_start": "2026-12-19",
-  "period_end": "2026-12-26",
+  "generated_at": "2026-12-27T07:01:25+09:00",
+  "period_start": "2026-12-20",
+  "period_end": "2026-12-27",
   "articles": [
     {
       "id": 1,
@@ -32,7 +32,7 @@
       "summary": ""
     },
     {
-      "id": 6,
+      "id": 5,
       "group": "others",
       "score": 70,
       "category": "プロダクト戦略",
@@ -46,7 +46,7 @@
       "summary": ""
     },
     {
-      "id": 7,
+      "id": 6,
       "group": "others",
       "score": 70,
       "category": "プロダクト戦略",
@@ -60,7 +60,7 @@
       "summary": ""
     },
     {
-      "id": 9,
+      "id": 8,
       "group": "others",
       "score": 65,
       "category": "プロダクト戦略",
@@ -74,7 +74,7 @@
       "summary": ""
     },
     {
-      "id": 10,
+      "id": 9,
       "group": "others",
       "score": 65,
       "category": "B2B SaaS",
