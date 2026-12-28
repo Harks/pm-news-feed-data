@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T22:24:46.889Z",
+  "updated_at": "2026-12-28T22:11:11.390Z",
   "domains": {
     "note.com": {
       "mode": "text",
-      "checked_at": "2026-12-21T09:20:28.584Z",
-      "sample_url": "https://note.com/yuka_guate/n/nd57d79e1313c"
+      "checked_at": "2026-12-28T22:10:41.419Z",
+      "sample_url": "https://note.com/ka8sun_note/n/n18018cbae578"
     },
     "zenn.dev": {
       "mode": "page",
-      "checked_at": "2026-12-21T09:20:41.438Z",
-      "sample_url": "https://zenn.dev/shogithub/articles/893b2b452d5a21"
+      "checked_at": "2026-12-28T22:10:39.084Z",
+      "sample_url": "https://zenn.dev/securenavi_tech/articles/581b8441b6f7e0"
     },
     "departmentofproduct.substack.com": {
       "mode": "page",
@@ -24,13 +24,13 @@
     },
     "qiita.com": {
       "mode": "page",
-      "checked_at": "2026-12-21T09:21:31.107Z",
-      "sample_url": "https://qiita.com/horiologist/items/8a65e4692db03b3ecdc5"
+      "checked_at": "2026-12-28T22:11:11.390Z",
+      "sample_url": "https://qiita.com/mhamadajp/items/c9c390510db3a91b0cbc"
     },
     "buildersbox.corp-sansan.com": {
       "mode": "text",
-      "checked_at": "2026-12-21T09:20:52.848Z",
-      "sample_url": "https://buildersbox.corp-sansan.com/entry/2026/12/14/150000"
+      "checked_at": "2026-12-28T22:10:57.968Z",
+      "sample_url": "https://buildersbox.corp-sansan.com/entry/2026/12/23/143000"
     },
     "producttalk.org": {
       "mode": "page",
@@ -51,6 +51,11 @@
       "mode": "page",
       "checked_at": "2026-12-23T22:24:46.889Z",
       "sample_url": "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why"
+    },
+    "journal.muture.jp": {
+      "mode": "text",
+      "checked_at": "2026-12-28T22:10:46.342Z",
+      "sample_url": "https://journal.muture.jp/n/n4187394f2908"
     }
   }
 }
